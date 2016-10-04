@@ -10,11 +10,36 @@ Jag tänkte att vi borde ha en plats där vi kan samla vanligt förekommande ord
 ## Vanliga ord
 | Engelskt ord | Svenskt ord | Kommentar |
 | :----------- | :---------- | :-------- |
-| colonist | kolonist | I tidigare översättning har både 'kolonist' och 'kolonisatör' använts. Jag föredrar den kortare formen. |
-|"word"|"ord"|"kommentar"|
+|colonist|kolonist|I tidigare översättning har både 'kolonist' och 'kolonisatör' använts. Jag föredrar den kortare formen.|
+|cooldown|avsvalning|Från tidigare översättningar, jag har inget bättre förslag.|
+|stat|egenskap||
+|skill|förmåga||
+|trait|(person)drag||
+|pet|husdjur||
+|call|anrop|I sammanhanget 'radio'|
+|designate|||
+|melee|närkamp||
+|mechanoid|||
+|mental break|sammanbrott||
+|fermenting barrel|jäsningsfat|Fat (tunna) för att jäsa öl.|
+|wort|vört|Delprodukt i öltillverkning.|
+|haul|frakta|Från tidigare översättningar, jag har inget bättre förslag.|
+|fertility|bördighet||
+|grow|odla||
+|sow|plantera||
+|harvest|skörda||
+|harvestable|skördbar||
+|experience|erfarenhet||
+|policy|riktlinjer||
+
+## Ord som saknar (bra) översättning
+| Engelskt ord | Svenskt ord | Kommentar |
+| :----------- | :---------- | :-------- |
+|cryptocasket|???||
+|cryptosleep|???||
+|drop pod|???|Någonting med kapsel på slutet?|
 
 ## Omdiskuterade ord
 | Engelskt ord | Svenskt ord | Kommentar |
 | :----------- | :---------- | :-------- |
-| muffalo | ökenko | Just nu är översättningen ökenko, kanske borde ändras. |
-|"word"|"ord"|"kommentar"|
+| muffalo | ökenko | Just nu är översättningen ökenko, kanske borde ändras. Muffel förekommer ibland. |
