@@ -17,6 +17,8 @@ Jag tänkte att vi borde ha en plats där vi kan samla vanligt förekommande ord
 |trait|(person)drag||
 |pet|husdjur||
 |call|anrop|I sammanhanget 'radio'|
+|assign|tilldela||
+|unassign|frånta|äldre ord, "fråntaga", "att ta ifrån"|
 |designate|||
 |melee|närkamp||
 |mechanoid|||
