@@ -31,6 +31,7 @@ Jag tänkte att vi borde ha en plats där vi kan samla vanligt förekommande ord
 |harvestable|skördbar||
 |experience|erfarenhet||
 |policy|riktlinjer||
+|incapable|oförmögen||
 
 ## Ord som saknar (bra) översättning
 | Engelskt ord | Svenskt ord | Kommentar |
