@@ -38,7 +38,7 @@ Jag tänkte att vi borde ha en plats där vi kan samla vanligt förekommande ord
 ## Ord som saknar (bra) översättning
 | Engelskt ord | Svenskt ord | Kommentar |
 | :----------- | :---------- | :-------- |
-|cryptocasket|???||
+|cryptocasket|Sovkapsel???|"Sovkapsel" har använts på åtminstone ett ställe...|
 |cryptosleep|???||
 |drop pod|???|Någonting med kapsel på slutet?|
 
