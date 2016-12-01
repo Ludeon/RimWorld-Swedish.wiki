@@ -11,7 +11,7 @@ Jag tänkte att vi borde ha en plats där vi kan samla vanligt förekommande ord
 | Engelskt ord | Svenskt ord | Kommentar |
 | :----------- | :---------- | :-------- |
 |colonist|kolonist|I tidigare översättning har både 'kolonist' och 'kolonisatör' använts. Jag föredrar den kortare formen.|
-|cooldown|avsvalning/nedkylning|Från tidigare översättningar, jag har inget bättre förslag.|
+|cooldown|avsvalning/nedkylning/återhämtning|baseras på vad man menar|
 |stat|egenskap||
 |skill|förmåga||
 |trait|(person)drag||
