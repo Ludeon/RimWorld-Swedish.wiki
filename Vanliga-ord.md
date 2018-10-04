@@ -11,10 +11,10 @@
 |pet|husdjur||
 |call|anrop|I sammanhanget 'radio'|
 |assign|tilldela||
-|unassign|frånta|äldre ord, "fråntaga", "att ta ifrån"|
+|unassign|||
 |designate|||
-|mechanoid|||
-|mental break|nervsammanbrott||
+|mechanoid|mekanoid||
+|mental break|psykbryt, sammanbrott|beroende på sammanhang|
 |fermenting barrel|jäsningsfat|Fat (tunna) för att jäsa öl.|
 |wort|vört|Delprodukt i öltillverkning.|
 |fertility|bördighet||
@@ -25,10 +25,12 @@
 |experience|erfarenhet||
 |policy|riktlinje||
 |incapable|oförmögen||
-|Joywire|||
-|Go-juice|||
-|Luciferium|||
-|Ambrosia|Ambrosia|Är en riktig växt.
+|Joywire|Glädjetråd||
+|Go-juice|Gå-juice|?|
+|Luciferium|Luciferium||
+|Ambrosia|Ambrosia||
 |Smokeleaf||På något ställe är det översatt till Rökblad, kan vi komma på något annat?|
 |Psychite|||
-|Ya-yo|||
+|Ya-yo||Någonstans har flingor förekommit|
+|Wake-Up|va-kna||
+|recreation activity|Fritid(saktivitet)| Eftersom det är någon typ av intresse och aktivitet, inte att sova tex.|
